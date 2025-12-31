@@ -1,0 +1,7 @@
+{
+  "name": "HR Pro Manager",
+  "description": "A comprehensive HR management system with Excel import/export, smart data analysis using Gemini, and employee tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
